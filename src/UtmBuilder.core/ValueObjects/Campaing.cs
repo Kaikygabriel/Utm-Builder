@@ -2,6 +2,15 @@ namespace UtmBuilder.core.ValueObjects;
 
 public class Campaing
 {
+    /// <summary>
+    ///     Create new Campaing
+    /// </summary>
+    /// <param name="source">The traffic source that identifies where visitors come from, such as Google, Facebook, or other platforms.</param>
+    /// <param name="medium">The marketing channel used to deliver the campaign, such as email, social media, paid ads, or organic search.</param>
+    /// <param name="name">The campaign name, used to identify and distinguish it from other marketing campaigns.</param>
+    /// <param name="id">A unique identifier assigned to the campaign for tracking and organization purposes.</param>
+    /// <param name="term">The keyword or search term associated with the campaign, commonly used for paid search advertising.</param>
+    /// <param name="content">Identifies the specific ad, link, or content variation used to differentiate campaign creatives.</param>
     public Campaing(string source, string medium, string name, string? id = null, string? term= null, string? content= null)
     {
         Source = source;
@@ -12,10 +21,28 @@ public class Campaing
         Content = content;
     }
 
+    /// <summary>
+    /// The traffic source that identifies where visitors come from, such as Google, Facebook, or other platforms.
+    /// </summary>
     public string Source { get;private set; }
+    /// <summary>
+    /// The marketing channel used to deliver the campaign, such as email, social media, paid ads, or organic search.
+    /// </summary>
     public string Medium { get;private set; }
+    /// <summary>
+    /// The campaign name, used to identify and distinguish it from other marketing campaigns.
+    /// </summary>
     public string Name { get;private set; }
+    /// <summary>
+    /// A unique identifier assigned to the campaign for tracking and organization purposes.
+    /// </summary>
     public string? Id { get; private set; }
+    /// <summary>
+    /// The keyword or search term associated with the campaign, commonly used for paid search advertising.
+    /// </summary>
     public string? Term { get;private set; }
+    /// <summary>
+    /// Identifies the specific ad, link, or content variation used to differentiate campaign creatives.
+    /// </summary>
     public string? Content { get;private set; }
 }

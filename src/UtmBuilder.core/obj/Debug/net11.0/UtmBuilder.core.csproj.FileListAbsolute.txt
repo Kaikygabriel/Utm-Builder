@@ -1,0 +1,13 @@
+/home/kaiky/Documentos/kaka/c#/projetos/UtmBuilder/src/UtmBuilder.core/bin/Debug/net11.0/UtmBuilder.core.deps.json
+/home/kaiky/Documentos/kaka/c#/projetos/UtmBuilder/src/UtmBuilder.core/bin/Debug/net11.0/UtmBuilder.core.dll
+/home/kaiky/Documentos/kaka/c#/projetos/UtmBuilder/src/UtmBuilder.core/bin/Debug/net11.0/UtmBuilder.core.pdb
+/home/kaiky/Documentos/kaka/c#/projetos/UtmBuilder/src/UtmBuilder.core/obj/Debug/net11.0/UtmBuilder.core.GeneratedMSBuildEditorConfig.editorconfig
+/home/kaiky/Documentos/kaka/c#/projetos/UtmBuilder/src/UtmBuilder.core/obj/Debug/net11.0/UtmBuilder.core.AssemblyInfoInputs.cache
+/home/kaiky/Documentos/kaka/c#/projetos/UtmBuilder/src/UtmBuilder.core/obj/Debug/net11.0/UtmBuilder.core.AssemblyInfo.cs
+/home/kaiky/Documentos/kaka/c#/projetos/UtmBuilder/src/UtmBuilder.core/obj/Debug/net11.0/UtmBuilder.core.csproj.CoreCompileInputs.cache
+/home/kaiky/Documentos/kaka/c#/projetos/UtmBuilder/src/UtmBuilder.core/obj/Debug/net11.0/UtmBuilder.core.sourcelink.json
+/home/kaiky/Documentos/kaka/c#/projetos/UtmBuilder/src/UtmBuilder.core/obj/Debug/net11.0/UtmBuilder.core.dll
+/home/kaiky/Documentos/kaka/c#/projetos/UtmBuilder/src/UtmBuilder.core/obj/Debug/net11.0/refint/UtmBuilder.core.dll
+/home/kaiky/Documentos/kaka/c#/projetos/UtmBuilder/src/UtmBuilder.core/obj/Debug/net11.0/UtmBuilder.core.pdb
+/home/kaiky/Documentos/kaka/c#/projetos/UtmBuilder/src/UtmBuilder.core/obj/Debug/net11.0/ref/UtmBuilder.core.dll
+/home/kaiky/Documentos/kaka/c#/projetos/UtmBuilder/src/UtmBuilder.core/obj/Debug/net11.0/UtmBuild.60420E2B.Up2Date
