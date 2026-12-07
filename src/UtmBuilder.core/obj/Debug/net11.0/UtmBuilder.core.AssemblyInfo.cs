@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("UtmBuilder.core")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+19723785a97f5d8a6a819e6ae33a1df4fbe7e669")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a21801d19daedbb62a4498016b8983524e115ea5")]
 [assembly: System.Reflection.AssemblyProductAttribute("UtmBuilder.core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("UtmBuilder.core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

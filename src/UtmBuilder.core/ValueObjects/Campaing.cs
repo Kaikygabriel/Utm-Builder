@@ -1,3 +1,5 @@
+using UtmBuilder.core.Exceptions;
+
 namespace UtmBuilder.core.ValueObjects;
 
 public class Campaing
@@ -19,6 +21,10 @@ public class Campaing
         Id = id;
         Term = term;
         Content = content;
+        
+        InvalidCampaingException.ThrowIfNull(source,"Source in campaing is null");
+        InvalidCampaingException.ThrowIfNull(Medium,"Medium in campaing is null");
+        InvalidCampaingException.ThrowIfNull(Name,"Name in campaing is null");
     }
 
     /// <summary>
