@@ -12,6 +12,6 @@ public class InvalidCampaingException : Exception
     public static void ThrowIfNull(string value,string message = DefaultErrorMessage)
     {
         if (string.IsNullOrWhiteSpace(value))
-            throw new Exception(message);
+            throw new InvalidCampaingException(message);
     }
 }
