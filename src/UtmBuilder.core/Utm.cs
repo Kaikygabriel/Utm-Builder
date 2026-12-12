@@ -20,7 +20,9 @@ public class Utm
 
     public override string ToString()
         => $"{Url.Address}?{string.Join('&',Campaing.GetSegments())}";
-    
+
+    public static implicit operator string(Utm utm)
+        => utm.ToString();
     public static implicit operator Utm(string link)
     {
         if (string.IsNullOrWhiteSpace(link))
