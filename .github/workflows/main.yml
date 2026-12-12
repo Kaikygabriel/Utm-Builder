@@ -21,13 +21,13 @@ jobs:
           dotnet-version: '11.0.x'
       
       - name : build
-        run : dotnet build -c Release
+        run : dotnet build src/UtmBuilder.core -c Release
       
       - name: test
         run : dotnet test 
       
       - name : build package
-        run : dotnet package -c Release -o ./package
+        run : dotnet package src/UtmBuilder.core -c Release -o ./package
       
       - name: add source
         run : dotnet nuget add source --username OWNER --password YOUR_GITHUB_PAT --store-password-in-clear-text --name github "https://nuget.pkg.github.com/OWNER/index.json"
