@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Release")]
 [assembly: System.Reflection.AssemblyDescriptionAttribute("Package to build Utms")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+1866cf2e5dd0ac9a2db775395d59fe1c9c76daec")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+22bb9ff8615a58738b6dc4f1c79e511fec67f4d6")]
 [assembly: System.Reflection.AssemblyProductAttribute("UtmBuilder.core")]
 [assembly: System.Reflection.AssemblyTitleAttribute("UtmBuilder.core")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
