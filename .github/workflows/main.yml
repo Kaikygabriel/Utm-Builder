@@ -24,7 +24,7 @@ jobs:
         run : dotnet build src/UtmBuilder.core -c Release
       
       - name: test
-        run : dotnet test 
+        run : dotnet test  src/UtmBuilder.core.test
       
       - name : build package
         run : dotnet package src/UtmBuilder.core -c Release -o ./package
