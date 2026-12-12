@@ -12,25 +12,25 @@ jobs:
     runs-on: ubuntu-latest
     
     steps:
-      name : checkout repository
-      uses: actions/checkout@v7
+      - name : checkout repository
+        uses: actions/checkout@v7
       
-      name : setup .net
-      uses : actions/setup-dotnet@v6
-      with:
-        dotnet-version: '11.0.x'
+      - name : setup .net
+        uses : actions/setup-dotnet@v6
+        with:
+          dotnet-version: '11.0.x'
       
-      name : build
-      run : dotnet build -c Release
+      - name : build
+        run : dotnet build -c Release
       
-      name: test
-      run : dotnet test 
+      - name: test
+        run : dotnet test 
       
-      name : build package
-      run : dotnet package -c Release -o ./package
+      - name : build package
+        run : dotnet package -c Release -o ./package
       
-      name: add source
-      run : dotnet nuget add source --username OWNER --password YOUR_GITHUB_PAT --store-password-in-clear-text --name github "https://nuget.pkg.github.com/OWNER/index.json"
+      - name: add source
+        run : dotnet nuget add source --username OWNER --password YOUR_GITHUB_PAT --store-password-in-clear-text --name github "https://nuget.pkg.github.com/OWNER/index.json"
       
-      name: publish
-      run : dotnet nuget push "./package/UtmBuilder.core.1.0.0.nupkg" --api-key YOUR_GITHUB_PAT --source "github"
+      - name: publish
+        run : dotnet nuget push "./package/UtmBuilder.core.1.0.0.nupkg" --api-key YOUR_GITHUB_PAT --source "github"
